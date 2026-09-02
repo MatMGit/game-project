@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://kfy3f6euj0x3"]
+
+[node name="MainGame" type="Node" unique_id=335424571]
+
+[node name="World" type="Node2D" parent="." unique_id=563372774]
+
+[node name="Level" type="Node2D" parent="World" unique_id=1134216673]
+
+[node name="Entities" type="Node2D" parent="World" unique_id=982027931]
+
+[node name="System" type="Node" parent="." unique_id=1441702523]
+
+[node name="Spawn" type="Node" parent="System" unique_id=1817853125]
+
+[node name="Hud" type="CanvasLayer" parent="." unique_id=577039913]
+
+[node name="HudRoot" type="CanvasLayer" parent="Hud" unique_id=46357048]
+
+[node name="Menu" type="CanvasLayer" parent="." unique_id=2083432334]
+
+[node name="MenuRoot" type="CanvasLayer" parent="Menu" unique_id=928267106]
