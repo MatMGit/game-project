@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardResource" format=3 uid="uid://d4grq266bdjar"]
+
+[ext_resource type="Script" uid="uid://b33cqrlr3lgu0" path="res://Scripts/ResourceScripts/CardResource.cs" id="1_x84aa"]
+
+[resource]
+script = ExtResource("1_x84aa")
+CardName = "Defend"
+CardDescription = "Prevents 3 Damage"
+CardCost = 2
+metadata/_custom_type_script = "uid://b33cqrlr3lgu0"
