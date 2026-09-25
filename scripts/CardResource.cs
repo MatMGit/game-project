@@ -2,7 +2,7 @@ using Godot;
 using System;
 
 [GlobalClass]
-public partial class card_resource : Resource
+public partial class CardResource : Resource
 {
 	[Export]
 	public String CardName { get; set; } = "";
