@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://beruipa41ppg0"]
 
+[ext_resource type="PackedScene" uid="uid://tp87khss7uts" path="res://Scenes/Card.tscn" id="1_8etcy"]
+[ext_resource type="Script" uid="uid://bykknwscw33i5" path="res://Scenes/TestSpawnCard.cs" id="2_frf35"]
+
 [node name="MainGame" type="Node" unique_id=335424571]
 process_mode = 3
 
@@ -13,6 +16,16 @@ process_mode = 1
 [node name="System" type="Node" parent="." unique_id=1441702523]
 
 [node name="Spawn" type="Node" parent="System" unique_id=1817853125]
+
+[node name="Card" parent="System" unique_id=73870487 instance=ExtResource("1_8etcy")]
+
+[node name="test spawn card" type="Button" parent="System" unique_id=2031928415]
+offset_left = 177.0
+offset_top = 95.0
+offset_right = 312.0
+offset_bottom = 164.0
+text = "spawn card"
+script = ExtResource("2_frf35")
 
 [node name="Hud" type="CanvasLayer" parent="." unique_id=577039913]
 process_mode = 1
