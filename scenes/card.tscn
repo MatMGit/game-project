@@ -3,13 +3,13 @@
 [ext_resource type="Script" uid="uid://bgo1jublpwin0" path="res://Scripts/Card.cs" id="1_pnb5n"]
 [ext_resource type="Script" uid="uid://b33cqrlr3lgu0" path="res://Scripts/ResourceScripts/CardResource.cs" id="2_3p273"]
 
-[sub_resource type="Resource" id="Resource_vxg5f"]
+[sub_resource type="Resource" id="Resource_mvx3s"]
 script = ExtResource("2_3p273")
 metadata/_custom_type_script = "uid://b33cqrlr3lgu0"
 
 [node name="Card" type="Node2D" unique_id=73870487]
 script = ExtResource("1_pnb5n")
-Data = SubResource("Resource_vxg5f")
+CardData = SubResource("Resource_mvx3s")
 
 [node name="BaseCardSprite" type="Sprite2D" parent="." unique_id=482003148]
 
