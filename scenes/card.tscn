@@ -5,6 +5,7 @@
 
 [sub_resource type="Resource" id="Resource_mvx3s"]
 script = ExtResource("2_3p273")
+CardImage = []
 metadata/_custom_type_script = "uid://b33cqrlr3lgu0"
 
 [node name="Card" type="Node2D" unique_id=73870487]

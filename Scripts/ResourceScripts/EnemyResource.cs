@@ -6,5 +6,5 @@ public partial class EnemyResource : Resource
 {
 	[Export] public String EnemyName { get; set; } = "";
 	[Export] public int Health { get; set; } = 0;
-	[Export] public PackedScene EnemyImage { get; set; }
+	[Export] public Texture2D EnemyImage { get; set;} = null;
 }

@@ -1,9 +1,11 @@
 [gd_resource type="Resource" script_class="EnemyResource" format=3 uid="uid://d13tdocjs8jik"]
 
 [ext_resource type="Script" uid="uid://bkle17s1tthp" path="res://Scripts/ResourceScripts/EnemyResource.cs" id="1_2ube8"]
+[ext_resource type="Texture2D" uid="uid://sqoo74h8qg3v" path="res://Sprites/Enemies/abuse_goblin_60sec.png" id="1_hto0s"]
 
 [resource]
 script = ExtResource("1_2ube8")
 EnemyName = "Goblin"
 Health = 10
+EnemyImage = ExtResource("1_hto0s")
 metadata/_custom_type_script = "uid://bkle17s1tthp"
