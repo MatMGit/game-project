@@ -19,15 +19,21 @@ process_mode = 1
 
 [node name="Spawn" type="Node" parent="System" unique_id=1817853125]
 
-[node name="Hud" type="CanvasLayer" parent="." unique_id=577039913]
+[node name="UserInterface" type="Control" parent="." unique_id=1304862892]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Hud" type="CanvasLayer" parent="UserInterface" unique_id=577039913]
 process_mode = 1
 
-[node name="HudRoot" type="CanvasLayer" parent="Hud" unique_id=46357048]
+[node name="HudRoot" type="CanvasLayer" parent="UserInterface/Hud" unique_id=46357048]
 
-[node name="Menu" type="CanvasLayer" parent="." unique_id=2083432334]
+[node name="Menu" type="CanvasLayer" parent="UserInterface" unique_id=2083432334]
 process_mode = 2
 
-[node name="MenuRoot" type="CanvasLayer" parent="Menu" unique_id=928267106]
+[node name="MenuRoot" type="CanvasLayer" parent="UserInterface/Menu" unique_id=928267106]
 
 [node name="Debug" type="CanvasLayer" parent="." unique_id=234969657]
 process_mode = 3
@@ -58,5 +64,3 @@ text = "create card 2"
 [node name="CanvasLayer" type="CanvasLayer" parent="Debug/DebugRoot/SpawnCards" unique_id=1733392310]
 
 [node name="SpawnLocation" type="Node2D" parent="Debug/DebugRoot/SpawnCards/CanvasLayer" unique_id=676351526]
-
-[connection signal="pressed" from="Debug/DebugRoot/SpawnCards/Button" to="Debug/DebugRoot/SpawnCards" method="_on_button_pressed"]

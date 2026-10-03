@@ -1,12 +1,13 @@
-[gd_resource type="Resource" script_class="CardResource" format=3 uid="uid://bn2iaeoq8611c"]
+[gd_resource type="Resource" script_class="CardStatResource" format=3 uid="uid://62w8ro3emby6"]
 
-[ext_resource type="Script" uid="uid://b33cqrlr3lgu0" path="res://Scripts/ResourceScripts/CardResource.cs" id="1_ph1xq"]
-[ext_resource type="Texture2D" uid="uid://c7tk13wchi1fv" path="res://Sprites/Cards/cardplaceholder.png" id="1_qwd7k"]
+[ext_resource type="Script" uid="uid://bsp1x4xw62uv8" path="res://Scripts/ResourceScripts/CardStatResource.cs" id="1_qif5v"]
+[ext_resource type="Texture2D" uid="uid://c7tk13wchi1fv" path="res://Resources/Textures/Cards/cardplaceholder.png" id="1_qwd7k"]
 
 [resource]
-script = ExtResource("1_ph1xq")
+script = ExtResource("1_qif5v")
 CardName = "Attack"
+CardType = 1
 CardDescription = "Deal 1 Damage"
 CardCost = 1
-CardImage = [ExtResource("1_qwd7k")]
-metadata/_custom_type_script = "uid://b33cqrlr3lgu0"
+CardImage = ExtResource("1_qwd7k")
+metadata/_custom_type_script = "uid://bsp1x4xw62uv8"

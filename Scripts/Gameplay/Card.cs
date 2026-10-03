@@ -1,10 +1,10 @@
 using Godot;
 using System;
 
-public partial class Card : Node2D
+public partial class CardVisuals : Node2D
 {
-	private CardResource _cardData;
-	[Export] public CardResource CardData
+	private CardStatResource _cardData;
+	[Export] public CardStatResource CardData
 	{
 		get => _cardData;
 		set => _cardData = value;

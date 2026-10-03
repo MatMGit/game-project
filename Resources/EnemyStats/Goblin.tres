@@ -1,11 +1,11 @@
-[gd_resource type="Resource" script_class="EnemyResource" format=3 uid="uid://d13tdocjs8jik"]
+[gd_resource type="Resource" script_class="EnemyStatResource" format=3 uid="uid://ckfdwm2g7v3k2"]
 
-[ext_resource type="Script" uid="uid://bkle17s1tthp" path="res://Scripts/ResourceScripts/EnemyResource.cs" id="1_2ube8"]
-[ext_resource type="Texture2D" uid="uid://sqoo74h8qg3v" path="res://Sprites/Enemies/abuse_goblin_60sec.png" id="1_hto0s"]
+[ext_resource type="Texture2D" uid="uid://sqoo74h8qg3v" path="res://Resources/Textures/Enemies/abuse_goblin_60sec.png" id="1_hto0s"]
+[ext_resource type="Script" uid="uid://bi7ns3yawbn4y" path="res://Scripts/ResourceScripts/EnemyStatResource.cs" id="1_m1hfm"]
 
 [resource]
-script = ExtResource("1_2ube8")
+script = ExtResource("1_m1hfm")
 EnemyName = "Goblin"
 Health = 10
 EnemyImage = ExtResource("1_hto0s")
-metadata/_custom_type_script = "uid://bkle17s1tthp"
+metadata/_custom_type_script = "uid://bi7ns3yawbn4y"

@@ -1,18 +1,36 @@
 [gd_scene format=3 uid="uid://tp87khss7uts"]
 
-[ext_resource type="Script" uid="uid://bgo1jublpwin0" path="res://Scripts/Card.cs" id="1_pnb5n"]
-[ext_resource type="Script" uid="uid://b33cqrlr3lgu0" path="res://Scripts/ResourceScripts/CardResource.cs" id="2_3p273"]
+[ext_resource type="Script" uid="uid://bgo1jublpwin0" path="res://Scripts/Gameplay/Card.cs" id="1_qxlx8"]
+
+[sub_resource type="CSharpScript" id="CSharpScript_pnb5n"]
+script/source = "using Godot;
+using System;
+
+[GlobalClass]
+public partial class CardResource : Resource
+{
+	[Export] public String CardName { get; set; } = \"\";
+	[Export] public String CardDescription { get; set; } = \"\";
+	[Export] public int CardCost { get; set; } = 0;
+	[Export] public Godot.Collections.Array CardImage { get; set;} = null;
+}
+"
 
 [sub_resource type="Resource" id="Resource_mvx3s"]
-script = ExtResource("2_3p273")
-CardImage = []
+script = SubResource("CSharpScript_pnb5n")
 metadata/_custom_type_script = "uid://b33cqrlr3lgu0"
 
-[node name="Card" type="Node2D" unique_id=73870487]
-script = ExtResource("1_pnb5n")
+[node name="CardVisuals" type="Node2D" unique_id=73870487]
+script = ExtResource("1_qxlx8")
 CardData = SubResource("Resource_mvx3s")
 
-[node name="BaseCardSprite" type="Sprite2D" parent="." unique_id=482003148]
+[node name="BaseCard" type="Node2D" parent="." unique_id=1561359482]
+
+[node name="BaseCardSprite" type="Sprite2D" parent="BaseCard" unique_id=482003148]
+
+[node name="CardTypeLabel" type="Label" parent="." unique_id=316314573]
+offset_right = 40.0
+offset_bottom = 23.0
 
 [node name="CardName" type="Node2D" parent="." unique_id=597922455]
 
@@ -32,6 +50,6 @@ offset_bottom = 23.0
 offset_right = 40.0
 offset_bottom = 23.0
 
-[node name="CardImage" type="Node2D" parent="." unique_id=949473825]
+[node name="CardPortrait" type="Node2D" parent="." unique_id=949473825]
 
-[node name="CardImageSprite" type="Sprite2D" parent="CardImage" unique_id=136489691]
+[node name="CardPortraitSprite" type="Sprite2D" parent="CardPortrait" unique_id=136489691]
