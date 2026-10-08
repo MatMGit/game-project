@@ -1,28 +1,9 @@
 [gd_scene format=3 uid="uid://tp87khss7uts"]
 
-[ext_resource type="Script" uid="uid://bgo1jublpwin0" path="res://Scripts/Gameplay/Card.cs" id="1_qxlx8"]
-
-[sub_resource type="CSharpScript" id="CSharpScript_pnb5n"]
-script/source = "using Godot;
-using System;
-
-[GlobalClass]
-public partial class CardResource : Resource
-{
-	[Export] public String CardName { get; set; } = \"\";
-	[Export] public String CardDescription { get; set; } = \"\";
-	[Export] public int CardCost { get; set; } = 0;
-	[Export] public Godot.Collections.Array CardImage { get; set;} = null;
-}
-"
-
-[sub_resource type="Resource" id="Resource_mvx3s"]
-script = SubResource("CSharpScript_pnb5n")
-metadata/_custom_type_script = "uid://b33cqrlr3lgu0"
+[ext_resource type="Script" uid="uid://bgo1jublpwin0" path="res://Scripts/Gameplay/CardVisuals.cs" id="1_qxlx8"]
 
 [node name="CardVisuals" type="Node2D" unique_id=73870487]
 script = ExtResource("1_qxlx8")
-CardData = SubResource("Resource_mvx3s")
 
 [node name="BaseCard" type="Node2D" parent="." unique_id=1561359482]
 

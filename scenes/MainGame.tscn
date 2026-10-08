@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://beruipa41ppg0"]
 
-[ext_resource type="PackedScene" uid="uid://tp87khss7uts" path="res://Scenes/Card.tscn" id="1_8etcy"]
+[ext_resource type="PackedScene" uid="uid://tp87khss7uts" path="res://Scenes/CardVisuals.tscn" id="1_8etcy"]
 [ext_resource type="Script" uid="uid://c5feeb36w2ocb" path="res://Scripts/Debug/SpawnCards.cs" id="2_frf35"]
 
 [node name="MainGame" type="Node" unique_id=335424571]
@@ -13,7 +13,7 @@ process_mode = 1
 
 [node name="Entities" type="Node2D" parent="World" unique_id=982027931]
 
-[node name="Card" parent="World" unique_id=73870487 instance=ExtResource("1_8etcy")]
+[node name="CardVisuals" parent="World" unique_id=73870487 instance=ExtResource("1_8etcy")]
 
 [node name="System" type="Node" parent="." unique_id=1441702523]
 
@@ -64,3 +64,6 @@ text = "create card 2"
 [node name="CanvasLayer" type="CanvasLayer" parent="Debug/DebugRoot/SpawnCards" unique_id=1733392310]
 
 [node name="SpawnLocation" type="Node2D" parent="Debug/DebugRoot/SpawnCards/CanvasLayer" unique_id=676351526]
+
+[connection signal="pressed" from="Debug/DebugRoot/SpawnCards/Button" to="Debug/DebugRoot/SpawnCards" method="_on_button_pressed"]
+[connection signal="pressed" from="Debug/DebugRoot/SpawnCards/Button2" to="Debug/DebugRoot/SpawnCards" method="_on_button_2_pressed"]
