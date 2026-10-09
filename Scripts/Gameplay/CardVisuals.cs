@@ -3,32 +3,27 @@ using System;
 
 public partial class CardVisuals : Node2D
 {
-	private CardStatResource _cardData;
-	[Export] public CardStatResource CardData
-	{
-		get => _cardData;
-		set => _cardData = value;
-	}
+	[Export] public CardStatResource CardData { get; set; }
 	public override void _Ready()
 	{
-		SetCardValue();
+		UpdateCardValue(); // Obtains resource data
 		UpdateCardGraphics();
 	}
-	private void SetCardValue()
+	public void UpdateCardValue() 
 	{
-		if (_cardData == null) return;
+		if (CardData == null) return;
 
-		GetNode<Label>("CardName/NameLabel").Text = _cardData.CardName;
-		GetNode<Label>("CardDescription").Text = _cardData.CardDescription;
-		GetNode<Label>("CostDisplay/CostLabel").Text = _cardData.CardCost.ToString();
+		GetNode<Label>("CardName/NameLabel").Text = CardData.CardName;
+		GetNode<Label>("CardDescription").Text = CardData.CardDescription;
+		GetNode<Label>("CostDisplay/CostLabel").Text = CardData.CardCost.ToString();
 	}
-	private void UpdateCardGraphics()
+	public void UpdateCardGraphics()
 	{
-		if (_cardData == null) return;
+		if (CardData == null) return;
 
 		// WIP Base Sprite Logic
 		// WIP Cost Base Sprite Logic
-		GetNode<Sprite2D>("CardImage/CardImageSprite").Texture = _cardData.CardImage;
+		GetNode<Sprite2D>("CardPortrait/CardPortraitSprite").Texture = CardData.CardImage;
 		
 	}
 }

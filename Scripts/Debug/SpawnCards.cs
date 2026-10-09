@@ -3,14 +3,14 @@ using System;
 
 public partial class SpawnCards : Node2D
 {
-	[Export] private PackedScene cardVisuals;
-	public override void _Ready()
-	{
-	}
+	[Export] private PackedScene CardVisualsScene;
 
-	public void _on_button_pressed()
+	public void SpawnCard(CardStatResource data)
 	{
-		Node2D NewCard = cardVisuals.Instantiate<Node2D>();
+
+		CardVisuals NewCard = CardVisualsScene.Instantiate<CardVisuals>();
+		NewCard.CardData = data; //Set CardData so _Ready() goes before AddChild 
+		
 		AddChild(NewCard);
 	}
 }

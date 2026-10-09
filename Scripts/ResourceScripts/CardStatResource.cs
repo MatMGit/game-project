@@ -1,8 +1,7 @@
 using Godot;
 using System;
 
-[GlobalClass]
-public partial class CardStatResource : Resource
+[GlobalClass] public partial class CardStatResource : Resource // Contains the data for the resource
 {
 	[Export] public String CardName { get; set; } = "";
 	[Export] public CardType CardType { get; set; } = CardType.None;
@@ -12,7 +11,7 @@ public partial class CardStatResource : Resource
 
 }
 
-public enum CardType 
+public enum CardType // CardType list
 {
 	None,
 	Attack,
