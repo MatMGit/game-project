@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://beruipa41ppg0"]
 
-[ext_resource type="PackedScene" uid="uid://tp87khss7uts" path="res://Scenes/CardVisuals.tscn" id="1_8etcy"]
+[ext_resource type="PackedScene" uid="uid://tp87khss7uts" path="res://scenes/CardVisuals.tscn" id="1_8etcy"]
 [ext_resource type="Script" uid="uid://c5feeb36w2ocb" path="res://Scripts/Debug/SpawnCards.cs" id="2_frf35"]
+[ext_resource type="PackedScene" uid="uid://tp87khss7uts" path="res://Scenes/CardVisuals.tscn" id="3_d4f28"]
 [ext_resource type="Script" uid="uid://dhsliounkmnkr" path="res://Scripts/Debug/CardButton.cs" id="3_yprpe"]
 [ext_resource type="Resource" uid="uid://62w8ro3emby6" path="res://Resources/CardStats/AttackCard.tres" id="4_ybmw1"]
 [ext_resource type="Resource" uid="uid://cdooopetjei2r" path="res://Resources/CardStats/Defend.tres" id="5_321ql"]
@@ -49,7 +50,7 @@ offset_bottom = 40.0
 
 [node name="SpawnCards" type="Node2D" parent="Debug/DebugRoot" unique_id=1685715225]
 script = ExtResource("2_frf35")
-CardVisualsScene = ExtResource("1_8etcy")
+CardVisualsScene = ExtResource("3_d4f28")
 
 [node name="Button" type="Button" parent="Debug/DebugRoot/SpawnCards" unique_id=109847626]
 offset_left = 289.0
