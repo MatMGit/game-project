@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EnemyStatResource" format=3 uid="uid://c3vjuouggcj44"]
+
+[ext_resource type="Texture2D" uid="uid://d0i68u7nuya7n" path="res://Resources/Textures/Enemies/demon.png" id="1_8883e"]
+[ext_resource type="Script" uid="uid://bi7ns3yawbn4y" path="res://Scripts/ResourceScripts/EnemyStatResource.cs" id="1_tscjq"]
+
+[resource]
+script = ExtResource("1_tscjq")
+EnemyName = "Demon"
+Health = 100
+EnemyImage = ExtResource("1_8883e")
+metadata/_custom_type_script = "uid://bi7ns3yawbn4y"

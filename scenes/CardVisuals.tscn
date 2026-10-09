@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://tp87khss7uts"]
+
+[ext_resource type="Script" uid="uid://bgo1jublpwin0" path="res://Scripts/Gameplay/CardVisuals.cs" id="1_qxlx8"]
+
+[node name="CardVisuals" type="Node2D" unique_id=73870487]
+script = ExtResource("1_qxlx8")
+
+[node name="BaseCard" type="Node2D" parent="." unique_id=1561359482]
+
+[node name="BaseCardSprite" type="Sprite2D" parent="BaseCard" unique_id=482003148]
+
+[node name="CardTypeLabel" type="Label" parent="." unique_id=316314573]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="CardName" type="Node2D" parent="." unique_id=597922455]
+
+[node name="NameLabel" type="Label" parent="CardName" unique_id=1190053728]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="CardDescription" type="Label" parent="." unique_id=269060766]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="CostDisplay" type="Node2D" parent="." unique_id=1618805316]
+
+[node name="CostBaseSprite" type="Sprite2D" parent="CostDisplay" unique_id=183329191]
+
+[node name="CostLabel" type="Label" parent="CostDisplay" unique_id=998950640]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="CardPortrait" type="Node2D" parent="." unique_id=949473825]
+
+[node name="CardPortraitSprite" type="Sprite2D" parent="CardPortrait" unique_id=136489691]
