@@ -12,7 +12,7 @@ public partial class CardButton : Button
 
 	private void OnButtonPressed()
     {
-        var Spawner = GetNode<SpawnCards>("/root/MainGame/Debug/DebugRoot/SpawnCards");
+        var Spawner = GetNode<SpawnCards>("/root/MainGame/Debug/SpawnCards");
 		Spawner.SpawnCard(CardData);
     }
 }

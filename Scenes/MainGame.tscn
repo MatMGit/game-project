@@ -18,6 +18,8 @@ process_mode = 1
 
 [node name="CardVisuals" parent="World" unique_id=73870487 instance=ExtResource("3_d4f28")]
 
+[node name="Camera2D" type="Camera2D" parent="World" unique_id=1353440575]
+
 [node name="System" type="Node" parent="." unique_id=1441702523]
 
 [node name="Spawn" type="Node" parent="System" unique_id=1817853125]
@@ -40,22 +42,13 @@ process_mode = 2
 
 [node name="Debug" type="CanvasLayer" parent="." unique_id=234969657]
 process_mode = 3
+follow_viewport_enabled = true
 
-[node name="DebugRoot" type="Control" parent="Debug" unique_id=1329356092]
-layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="SpawnCards" type="Node2D" parent="Debug/DebugRoot" unique_id=1685715225]
+[node name="SpawnCards" type="Node2D" parent="Debug" unique_id=1685715225]
 script = ExtResource("2_frf35")
 CardVisualsScene = ExtResource("3_d4f28")
 
-[node name="Button" type="Button" parent="Debug/DebugRoot/SpawnCards" unique_id=109847626]
+[node name="Button" type="Button" parent="Debug/SpawnCards" unique_id=109847626]
 offset_left = 173.0
 offset_top = 53.0
 offset_right = 282.0
@@ -64,7 +57,7 @@ text = "create card 1"
 script = ExtResource("3_yprpe")
 CardData = ExtResource("4_ybmw1")
 
-[node name="Button2" type="Button" parent="Debug/DebugRoot/SpawnCards" unique_id=169640158]
+[node name="Button2" type="Button" parent="Debug/SpawnCards" unique_id=169640158]
 offset_left = 175.0
 offset_top = 102.0
 offset_right = 284.0
@@ -73,6 +66,6 @@ text = "create card 2"
 script = ExtResource("3_yprpe")
 CardData = ExtResource("5_321ql")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="Debug/DebugRoot/SpawnCards" unique_id=1733392310]
+[node name="CanvasLayer" type="CanvasLayer" parent="Debug/SpawnCards" unique_id=1733392310]
 
-[node name="SpawnLocation" type="Node2D" parent="Debug/DebugRoot/SpawnCards/CanvasLayer" unique_id=676351526]
+[node name="SpawnLocation" type="Node2D" parent="Debug/SpawnCards/CanvasLayer" unique_id=676351526]
