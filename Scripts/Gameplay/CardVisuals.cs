@@ -21,9 +21,12 @@ public partial class CardVisuals : Node2D
 	{
 		if (CardData == null) return;
 
-		// WIP Base Sprite Logic
-		// WIP Cost Base Sprite Logic
-		GetNode<Sprite2D>("CardPortrait/CardPortraitSprite").Texture = CardData.CardImage;
+		// May rework to use sprite comp 
+
+		GetNode<Sprite2D>("BaseCard/BaseCardComponent").Texture = CardData.TypeBaseTexture(); //reference card type
+		
+		// GetNode<Sprite2D>("CostDisplay/CostBaseComponent").Texture = CardData.; // path to costbasecomp sprite
+		GetNode<Sprite2D>("CardPortrait/CardPortraitComponent").Texture = CardData.CardImage;
 		
 	}
 }

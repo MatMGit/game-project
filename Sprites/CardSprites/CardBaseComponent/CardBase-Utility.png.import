@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d0i68u7nuya7n"
-path="res://.godot/imported/demon.png-c67fa228ead1ce0d28cbed1a72f8b396.ctex"
+uid="uid://cwq4126wkbmq0"
+path="res://.godot/imported/CardBase-Utility.png-3313b6dcbeb3b5c33187c7cf132b831e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Resources/Textures/Enemies/demon.png"
-dest_files=["res://.godot/imported/demon.png-c67fa228ead1ce0d28cbed1a72f8b396.ctex"]
+source_file="res://Sprites/CardSprites/CardBaseComponent/CardBase-Utility.png"
+dest_files=["res://.godot/imported/CardBase-Utility.png-3313b6dcbeb3b5c33187c7cf132b831e.ctex"]
 
 [params]
 

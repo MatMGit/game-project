@@ -1,7 +1,9 @@
 [gd_resource type="Resource" script_class="CardStatResource" format=3 uid="uid://62w8ro3emby6"]
 
 [ext_resource type="Script" uid="uid://bsp1x4xw62uv8" path="res://Scripts/ResourceScripts/CardStatResource.cs" id="1_qif5v"]
-[ext_resource type="Texture2D" uid="uid://c7tk13wchi1fv" path="res://Resources/Textures/Cards/cardplaceholder.png" id="1_qwd7k"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qif5v"]
+load_path = "res://.godot/imported/gun.png-7a42e80d024020152af5f142ce482276.ctex"
 
 [resource]
 script = ExtResource("1_qif5v")
@@ -9,5 +11,5 @@ CardName = "Attack"
 CardType = 1
 CardDescription = "Deal 1 Damage"
 CardCost = 1
-CardImage = ExtResource("1_qwd7k")
+CardImage = SubResource("CompressedTexture2D_qif5v")
 metadata/_custom_type_script = "uid://bsp1x4xw62uv8"

@@ -16,8 +16,6 @@ process_mode = 1
 
 [node name="Entities" type="Node2D" parent="World" unique_id=982027931]
 
-[node name="CardVisuals" parent="World" unique_id=73870487 instance=ExtResource("3_d4f28")]
-
 [node name="Camera2D" type="Camera2D" parent="World" unique_id=1353440575]
 
 [node name="System" type="Node" parent="." unique_id=1441702523]

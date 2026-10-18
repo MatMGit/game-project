@@ -1,13 +1,17 @@
 [gd_scene format=3 uid="uid://tp87khss7uts"]
 
 [ext_resource type="Script" uid="uid://bgo1jublpwin0" path="res://Scripts/Gameplay/CardVisuals.cs" id="1_qxlx8"]
+[ext_resource type="Texture2D" uid="uid://dspckdy6byu5h" path="res://Sprites/CardSprites/CardBaseComponent/CardBaseNone.png" id="2_xq6jx"]
+[ext_resource type="Texture2D" uid="uid://byjydvsjjq4b4" path="res://Sprites/CardSprites/CardFrameComponent/CardFrame.png" id="3_51ht8"]
+[ext_resource type="Texture2D" uid="uid://c7tk13wchi1fv" path="res://Sprites/CardSprites/CardPortraitComponent/cardplaceholder.png" id="3_tnqju"]
 
 [node name="CardVisuals" type="Node2D" unique_id=73870487]
 script = ExtResource("1_qxlx8")
 
 [node name="BaseCard" type="Node2D" parent="." unique_id=1561359482]
 
-[node name="BaseCardSprite" type="Sprite2D" parent="BaseCard" unique_id=482003148]
+[node name="BaseCardComponent" type="Sprite2D" parent="BaseCard" unique_id=482003148]
+texture = ExtResource("2_xq6jx")
 
 [node name="CardTypeLabel" type="Label" parent="." unique_id=316314573]
 offset_right = 40.0
@@ -25,12 +29,25 @@ offset_bottom = 23.0
 
 [node name="CostDisplay" type="Node2D" parent="." unique_id=1618805316]
 
-[node name="CostBaseSprite" type="Sprite2D" parent="CostDisplay" unique_id=183329191]
+[node name="CostBaseComponent" type="Sprite2D" parent="CostDisplay" unique_id=183329191]
+position = Vector2(87, -155)
 
 [node name="CostLabel" type="Label" parent="CostDisplay" unique_id=998950640]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 80.0
+offset_top = -152.0
+offset_right = 90.0
+offset_bottom = -129.0
+text = "1"
 
 [node name="CardPortrait" type="Node2D" parent="." unique_id=949473825]
 
-[node name="CardPortraitSprite" type="Sprite2D" parent="CardPortrait" unique_id=136489691]
+[node name="CardPortraitComponent" type="Sprite2D" parent="CardPortrait" unique_id=136489691]
+position = Vector2(0, -70)
+scale = Vector2(0.5, 0.2)
+texture = ExtResource("3_tnqju")
+
+[node name="CardFrame" type="Node2D" parent="." unique_id=953715343]
+
+[node name="CardFrameComponent" type="Sprite2D" parent="CardFrame" unique_id=218463956]
+texture_filter = 1
+texture = ExtResource("3_51ht8")
