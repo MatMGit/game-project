@@ -5,12 +5,10 @@ public partial class SpawnCards : Node2D
 {
 	[Export] private PackedScene CardVisualsScene;
 
-	public void SpawnCard(CardStatResource data)
+	public void SpawnCard(CardStatResource cardData)
 	{
-
-		CardVisuals NewCard = CardVisualsScene.Instantiate<CardVisuals>();
-		NewCard.CardData = data; //Set CardData so _Ready() goes before AddChild 
-		
-		AddChild(NewCard);
+		CardVisuals newCard = CardVisualsScene.Instantiate<CardVisuals>(); 
+		newCard.CardData = cardData; // Set CardData so _Ready() goes before AddChild 
+		AddChild(newCard); // Add scene tree
 	}
 }

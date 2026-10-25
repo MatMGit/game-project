@@ -21,8 +21,11 @@ script = ExtResource("1_qxlx8")
 texture = ExtResource("2_gghs3")
 
 [node name="CardTypeLabel" type="Label" parent="CardType" unique_id=316314573]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = -97.0
+offset_top = 138.0
+offset_right = 98.0
+offset_bottom = 157.0
+theme_override_font_sizes/font_size = 12
 
 [node name="CardName" type="Node2D" parent="." unique_id=597922455]
 
@@ -30,8 +33,12 @@ offset_bottom = 23.0
 texture = ExtResource("2_gwqqf")
 
 [node name="NameLabel" type="Label" parent="CardName" unique_id=1190053728]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = -110.0
+offset_top = -157.0
+offset_right = 68.0
+offset_bottom = -129.0
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="CardDescription" type="Node2D" parent="." unique_id=127602359]
 
@@ -39,8 +46,14 @@ offset_bottom = 23.0
 texture = ExtResource("3_gghs3")
 
 [node name="DescriptionLabel" type="Label" parent="CardDescription" unique_id=269060766]
-offset_right = 40.0
-offset_bottom = 23.0
+custom_maximum_size = Vector2(200, 95)
+offset_left = -100.0
+offset_top = 33.0
+offset_right = 100.0
+offset_bottom = 128.0
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
 
 [node name="CostDisplay" type="Node2D" parent="." unique_id=1618805316]
 
@@ -48,11 +61,12 @@ offset_bottom = 23.0
 texture = ExtResource("4_mw6uo")
 
 [node name="CostLabel" type="Label" parent="CostDisplay" unique_id=998950640]
-offset_left = 80.0
-offset_top = -152.0
-offset_right = 90.0
-offset_bottom = -129.0
-text = "1"
+offset_left = 87.0
+offset_top = -156.0
+offset_right = 106.0
+offset_bottom = -132.0
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="CardPortrait" type="Node2D" parent="." unique_id=949473825]
 

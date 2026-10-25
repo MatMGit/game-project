@@ -9,5 +9,5 @@ CardName = "Attack"
 CardType = 1
 CardDescription = "Deal 1 Damage"
 CardCost = 1
-CardImage = ExtResource("1_qwd7k")
+CardPortrait = ExtResource("1_qwd7k")
 metadata/_custom_type_script = "uid://bsp1x4xw62uv8"

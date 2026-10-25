@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://duw707g27bdy5"]
+
+[ext_resource type="Script" uid="uid://bcneirquci2p0" path="res://CardSystem.cs" id="1_i7o2r"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cq110"]
+radius = 100.0
+
+[node name="CardSystem" type="Node2D" unique_id=787825674 node_paths=PackedStringArray("TestCard")]
+script = ExtResource("1_i7o2r")
+CardAngle = 0.0
+TestCard = NodePath("")
+
+[node name="Deck" type="Node2D" parent="." unique_id=478052602]
+
+[node name="Hand" type="Node2D" parent="." unique_id=1297387988]
+
+[node name="DebugShape" type="CollisionShape2D" parent="Hand" unique_id=2073693026]
+shape = SubResource("CircleShape2D_cq110")
+
+[node name="Discard" type="Node2D" parent="." unique_id=999846554]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1016811433]

@@ -26,6 +26,10 @@ window/stretch/aspect="expand"
 
 project/assembly_name="game project"
 
+[gui]
+
+theme/custom="uid://bobq1turmmd8t"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

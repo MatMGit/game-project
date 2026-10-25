@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://drsdksfb778wt"
-path="res://.godot/imported/CardBase-Cursed.png-67db0ca9b4f2cb21d89cc73dcf323ef4.ctex"
+uid="uid://bpu8y12ws6352"
+path="res://.godot/imported/CardBaseAttack.png-3d1cf5d8bcbf529671f4af2a372a8200.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/CardSprites/CardBaseComponent/CardBase-Cursed.png"
-dest_files=["res://.godot/imported/CardBase-Cursed.png-67db0ca9b4f2cb21d89cc73dcf323ef4.ctex"]
+source_file="res://Sprites/CardSprites/CardBaseComponent/CardBaseAttack.png"
+dest_files=["res://.godot/imported/CardBaseAttack.png-3d1cf5d8bcbf529671f4af2a372a8200.ctex"]
 
 [params]
 
