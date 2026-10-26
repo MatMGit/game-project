@@ -3,8 +3,8 @@ using System;
 
 public partial class CardButton : Button
 {
-	[Export] public CardStatResource CardData { get; set; }
-
+	[Export] public CardStatResource CardData { get; set; } // Card
+    
 	public override void _Ready()
     {
         Pressed += OnButtonPressed; // Automatically connect the button's pressed signal
@@ -12,7 +12,7 @@ public partial class CardButton : Button
 
 	private void OnButtonPressed()
     {
-        var Spawner = GetNode<SpawnCards>("/root/MainGame/Debug/SpawnCards");
-		Spawner.SpawnCard(CardData);
+        SpawnCards spawner = GetTree().GetFirstNodeInGroup("CardSpawner") as SpawnCards; // Finds Spawner Group
+		spawner.SpawnCard(CardData);
     }
 }

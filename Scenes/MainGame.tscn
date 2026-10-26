@@ -1,10 +1,6 @@
 [gd_scene format=3 uid="uid://beruipa41ppg0"]
 
-[ext_resource type="Script" uid="uid://c5feeb36w2ocb" path="res://Scripts/Debug/SpawnCards.cs" id="2_frf35"]
-[ext_resource type="PackedScene" uid="uid://tp87khss7uts" path="res://Scenes/CardVisuals.tscn" id="3_d4f28"]
-[ext_resource type="Script" uid="uid://dhsliounkmnkr" path="res://Scripts/Debug/CardButton.cs" id="3_yprpe"]
-[ext_resource type="Resource" uid="uid://62w8ro3emby6" path="res://Resources/CardStats/AttackCard.tres" id="4_ybmw1"]
-[ext_resource type="Resource" uid="uid://cdooopetjei2r" path="res://Resources/CardStats/Defend.tres" id="5_321ql"]
+[ext_resource type="PackedScene" uid="uid://cbdq8gytqwlib" path="res://Scenes/SpawnCards.tscn" id="1_8etcy"]
 
 [node name="MainGame" type="Node" unique_id=335424571]
 process_mode = 3
@@ -42,28 +38,4 @@ process_mode = 2
 process_mode = 3
 follow_viewport_enabled = true
 
-[node name="SpawnCards" type="Node2D" parent="Debug" unique_id=1685715225]
-script = ExtResource("2_frf35")
-CardVisualsScene = ExtResource("3_d4f28")
-
-[node name="Button" type="Button" parent="Debug/SpawnCards" unique_id=109847626]
-offset_left = 173.0
-offset_top = 53.0
-offset_right = 282.0
-offset_bottom = 84.0
-text = "create card 1"
-script = ExtResource("3_yprpe")
-CardData = ExtResource("4_ybmw1")
-
-[node name="Button2" type="Button" parent="Debug/SpawnCards" unique_id=169640158]
-offset_left = 175.0
-offset_top = 102.0
-offset_right = 284.0
-offset_bottom = 133.0
-text = "create card 2"
-script = ExtResource("3_yprpe")
-CardData = ExtResource("5_321ql")
-
-[node name="CanvasLayer" type="CanvasLayer" parent="Debug/SpawnCards" unique_id=1733392310]
-
-[node name="SpawnLocation" type="Node2D" parent="Debug/SpawnCards/CanvasLayer" unique_id=676351526]
+[node name="SpawnCards" parent="Debug" unique_id=2004275936 instance=ExtResource("1_8etcy")]
