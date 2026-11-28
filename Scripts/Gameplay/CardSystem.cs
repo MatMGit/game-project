@@ -16,9 +16,9 @@ public partial class CardSystem : Node2D
 		{
 			Card card = new Card(cardData);
 			CardManager.AddTopDeck(card);
-			SpawnCards spawner = GetTree().GetFirstNodeInGroup("CardSpawner") as SpawnCards; // Finds Spawner Group
-			spawner.SpawnCard(cardData);
 		}
+		CardManager.ShuffleDeck();
+		CardManager.Draw(2);
 	}
 
 	//List<Card> Inventory = new List<Card>() { Attack, Attack, Block};
