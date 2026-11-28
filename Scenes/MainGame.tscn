@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://beruipa41ppg0"]
 
 [ext_resource type="PackedScene" uid="uid://cbdq8gytqwlib" path="res://Scenes/SpawnCards.tscn" id="1_8etcy"]
+[ext_resource type="PackedScene" uid="uid://duw707g27bdy5" path="res://Scenes/CardGameSystem.tscn" id="2_frf35"]
 
 [node name="MainGame" type="Node" unique_id=335424571]
 process_mode = 3
@@ -39,3 +40,5 @@ process_mode = 3
 follow_viewport_enabled = true
 
 [node name="SpawnCards" parent="Debug" unique_id=2004275936 instance=ExtResource("1_8etcy")]
+
+[node name="CardGameSystem" parent="Debug" unique_id=787825674 instance=ExtResource("2_frf35")]

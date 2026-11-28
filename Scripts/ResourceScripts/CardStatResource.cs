@@ -1,5 +1,6 @@
 using Godot;
 using System;
+using System.Collections.Generic;
 
 [GlobalClass] public partial class CardStatResource : Resource // Contains the data for the resource
 {
@@ -8,7 +9,6 @@ using System;
 	[Export] public String CardDescription { get; set; } = "";
 	[Export] public int CardCost { get; set; } = 0; 
 	[Export] public Texture2D CardPortrait { get; set;} = null;
-
 
 	public Texture2D TypeBaseTexture()
 	{
