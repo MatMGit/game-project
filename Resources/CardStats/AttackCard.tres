@@ -1,7 +1,15 @@
 [gd_resource type="Resource" script_class="CardStatResource" format=3 uid="uid://62w8ro3emby6"]
 
 [ext_resource type="Script" uid="uid://bsp1x4xw62uv8" path="res://Scripts/ResourceScripts/CardStatResource.cs" id="1_qif5v"]
-[ext_resource type="Texture2D" uid="uid://s73unps37ljy" path="res://Sprites/CardSprites/CardPortraitComponent/CardPortrait-Attack.png" id="1_qwd7k"]
+[ext_resource type="Script" uid="uid://b5sv2j8fd77go" path="res://Scripts/ResourceScripts/CardScript/Attack.cs" id="1_qwd7k"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qif5v"]
+load_path = "res://.godot/imported/CardPortrait-Attack.png-5e86b99cca6dbebfaf2a511e58bd7e92.ctex"
+
+[sub_resource type="Resource" id="Resource_elyqn"]
+script = ExtResource("1_qwd7k")
+Damage = 1
+metadata/_custom_type_script = "uid://b5sv2j8fd77go"
 
 [resource]
 script = ExtResource("1_qif5v")
@@ -9,5 +17,6 @@ CardName = "Attack"
 CardType = 1
 CardDescription = "Deal 1 Damage"
 CardCost = 1
-CardPortrait = ExtResource("1_qwd7k")
+CardPortrait = SubResource("CompressedTexture2D_qif5v")
+CardScriptResource = Array[Object]([SubResource("Resource_elyqn")])
 metadata/_custom_type_script = "uid://bsp1x4xw62uv8"

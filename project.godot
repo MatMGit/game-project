@@ -15,10 +15,6 @@ run/main_scene="uid://beruipa41ppg0"
 config/features=PackedStringArray("4.7", "C#", "GL Compatibility")
 config/icon="res://icon.svg"
 
-[autoload]
-
-SceneLoader="*uid://b1xlwx05n18w0"
-
 [display]
 
 window/size/viewport_width=1280

@@ -1,7 +1,12 @@
 [gd_resource type="Resource" script_class="CardStatResource" format=3 uid="uid://cdooopetjei2r"]
 
 [ext_resource type="Script" uid="uid://bsp1x4xw62uv8" path="res://Scripts/ResourceScripts/CardStatResource.cs" id="1_18ede"]
-[ext_resource type="Texture2D" uid="uid://b176uwmu72khg" path="res://Sprites/CardSprites/CardPortraitComponent/taco.png" id="1_jyvjs"]
+[ext_resource type="Script" uid="uid://cjwefanenmmt8" path="res://Scripts/ResourceScripts/CardScript/Defend.cs" id="1_jyvjs"]
+
+[sub_resource type="Resource" id="Resource_6s31a"]
+script = ExtResource("1_jyvjs")
+Defense = 1
+metadata/_custom_type_script = "uid://cjwefanenmmt8"
 
 [resource]
 script = ExtResource("1_18ede")
@@ -9,5 +14,5 @@ CardName = "Defend"
 CardType = 2
 CardDescription = "Defends 1 Damage"
 CardCost = 1
-CardImage = ExtResource("1_jyvjs")
+CardScriptResource = Array[Object]([SubResource("Resource_6s31a")])
 metadata/_custom_type_script = "uid://bsp1x4xw62uv8"

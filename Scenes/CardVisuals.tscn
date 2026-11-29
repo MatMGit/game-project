@@ -1,12 +1,15 @@
 [gd_scene format=3 uid="uid://tp87khss7uts"]
 
-[ext_resource type="Script" uid="uid://bgo1jublpwin0" path="res://Scripts/Gameplay/CardVisuals.cs" id="1_qxlx8"]
+[ext_resource type="Script" uid="uid://bgo1jublpwin0" path="res://Scripts/Rendering/CardVisuals.cs" id="1_qxlx8"]
 [ext_resource type="Texture2D" uid="uid://bqg6d4qefxls5" path="res://Sprites/CardSprites/CardBoxComponent/CardFrameComponent/CardPortraitFrame.png" id="2_51ht8"]
 [ext_resource type="Texture2D" uid="uid://bjvhcyouie57k" path="res://Sprites/CardSprites/CardBoxComponent/CardInfoComponent/CardType.png" id="2_gghs3"]
 [ext_resource type="Texture2D" uid="uid://c163ue7cvm5ce" path="res://Sprites/CardSprites/CardBoxComponent/CardInfoComponent/CardName.png" id="2_gwqqf"]
 [ext_resource type="Texture2D" uid="uid://3taahrj3b32p" path="res://Sprites/CardSprites/CardBoxComponent/CardInfoComponent/CardDescription.png" id="3_gghs3"]
 [ext_resource type="Texture2D" uid="uid://cqlbc32jrvwbv" path="res://Sprites/CardSprites/CardBoxComponent/CardFrameComponent/CardFrame.png" id="3_tnqju"]
 [ext_resource type="Texture2D" uid="uid://co56ihv0fwntt" path="res://Sprites/CardSprites/CardBoxComponent/CardInfoComponent/CardCost.png" id="4_mw6uo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6s31a"]
+size = Vector2(240, 336)
 
 [node name="CardVisuals" type="Node2D" unique_id=73870487]
 script = ExtResource("1_qxlx8")
@@ -80,3 +83,10 @@ texture = ExtResource("2_51ht8")
 [node name="CardFrameComponent" type="Sprite2D" parent="CardFrame" unique_id=218463956]
 texture_filter = 1
 texture = ExtResource("3_tnqju")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1260245952]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1031571540]
+shape = SubResource("RectangleShape2D_6s31a")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

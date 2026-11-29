@@ -5,7 +5,6 @@ using System.Collections.Generic;
 public partial class CardManager
 {
 	List<Card> DrawPile = new List<Card>();
-
 	List<Card> HandPile = new List<Card>();
 	List<Card> DiscardPile = new List<Card>();
 
@@ -29,16 +28,29 @@ public partial class CardManager
 			{
 				HandPile.Insert(0, DrawPile[0]);
 				DrawPile.RemoveAt(0);
+				Renderer.GetInstance().UpdateHandDisplay(this);
 			}
 		}
 	}
-	public void Play(int x)
+	public void Play(Card card, CardSystem cardSystem) // Hand to Discard + CardScript, exposes cardSystem to apply effects in game
 	{
+		foreach (var script in card.CardData.CardScriptResource)
+		{
+			script.Action(card, cardSystem);
+		}
+		Discard(card);
+
 		// Hand to Discard + CardScript
 	}
-	public void Discard(int x)
+	public void Discard(Card card) // Hand to Discard
 	{
-		// Hand to Discard
+		DiscardPile.Insert(0, DrawPile[0]);
+		HandPile.Remove(card);
+		Renderer.GetInstance().UpdateHandDisplay(this);
+	}
+	public List<Card> GetHand() // Copies hand for external use, prevents direct manipulation of hand
+	{
+		return new List<Card>(HandPile);
 	}
 }
 

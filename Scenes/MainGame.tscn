@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://beruipa41ppg0"]
 
-[ext_resource type="PackedScene" uid="uid://cbdq8gytqwlib" path="res://Scenes/SpawnCards.tscn" id="1_8etcy"]
 [ext_resource type="PackedScene" uid="uid://duw707g27bdy5" path="res://Scenes/CardGameSystem.tscn" id="2_frf35"]
+[ext_resource type="PackedScene" uid="uid://tp87khss7uts" path="res://Scenes/CardVisuals.tscn" id="2_yprpe"]
 
 [node name="MainGame" type="Node" unique_id=335424571]
 process_mode = 3
@@ -17,7 +17,8 @@ process_mode = 1
 
 [node name="System" type="Node" parent="." unique_id=1441702523]
 
-[node name="Spawn" type="Node" parent="System" unique_id=1817853125]
+[node name="CardGameSystem" parent="System" unique_id=787825674 instance=ExtResource("2_frf35")]
+CardVisualsScene = ExtResource("2_yprpe")
 
 [node name="UserInterface" type="Control" parent="." unique_id=1304862892]
 layout_mode = 3
@@ -38,7 +39,3 @@ process_mode = 2
 [node name="Debug" type="CanvasLayer" parent="." unique_id=234969657]
 process_mode = 3
 follow_viewport_enabled = true
-
-[node name="SpawnCards" parent="Debug" unique_id=2004275936 instance=ExtResource("1_8etcy")]
-
-[node name="CardGameSystem" parent="Debug" unique_id=787825674 instance=ExtResource("2_frf35")]
