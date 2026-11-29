@@ -28,25 +28,30 @@ public partial class CardManager
 			{
 				HandPile.Insert(0, DrawPile[0]);
 				DrawPile.RemoveAt(0);
-				Renderer.GetInstance().UpdateHandDisplay(this);
+				Renderer.GetInstance().AddCard(HandPile[0]);
 			}
 		}
+		Renderer.GetInstance().UpdateHandDisplay();
 	}
 	public void Play(Card card, CardSystem cardSystem) // Hand to Discard + CardScript, exposes cardSystem to apply effects in game
 	{
-		foreach (var script in card.CardData.CardScriptResource)
+		if (!HandPile.Contains(card)) // Check if in hand
+		{
+			GD.Print("Card not in hand"); // something
+			return;
+		}
+		foreach (var script in card.CardData.CardScriptResource) // Scripts of card
 		{
 			script.Action(card, cardSystem);
 		}
 		Discard(card);
-
-		// Hand to Discard + CardScript
 	}
 	public void Discard(Card card) // Hand to Discard
 	{
 		DiscardPile.Insert(0, DrawPile[0]);
 		HandPile.Remove(card);
-		Renderer.GetInstance().UpdateHandDisplay(this);
+		Renderer.GetInstance().UpdateHandDisplay();
+
 	}
 	public List<Card> GetHand() // Copies hand for external use, prevents direct manipulation of hand
 	{
