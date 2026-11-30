@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b176uwmu72khg"
-path="res://.godot/imported/taco.png-7a24d00d8a5c30d5533f6560885348e2.ctex"
+uid="uid://s73unps37ljy"
+path="res://.godot/imported/CardPortrait-Attack.png-5e86b99cca6dbebfaf2a511e58bd7e92.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Resources/Textures/Cards/taco.png"
-dest_files=["res://.godot/imported/taco.png-7a24d00d8a5c30d5533f6560885348e2.ctex"]
+source_file="res://Sprites/CardSprites/CardPortraitComponent/CardPortrait-Attack.png"
+dest_files=["res://.godot/imported/CardPortrait-Attack.png-5e86b99cca6dbebfaf2a511e58bd7e92.ctex"]
 
 [params]
 

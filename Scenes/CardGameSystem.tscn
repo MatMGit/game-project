@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://duw707g27bdy5"]
+
+[ext_resource type="Script" uid="uid://bcneirquci2p0" path="res://Scripts/Gameplay/CardSystem.cs" id="1_i7o2r"]
+[ext_resource type="Resource" uid="uid://cfadfjukfr2sv" path="res://Resources/Inventory.tres" id="2_gv5u4"]
+
+[node name="CardGameSystem" type="Node2D" unique_id=787825674]
+script = ExtResource("1_i7o2r")
+Inventory = ExtResource("2_gv5u4")

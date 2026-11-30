@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d0i68u7nuya7n"
-path="res://.godot/imported/demon.png-c67fa228ead1ce0d28cbed1a72f8b396.ctex"
+uid="uid://bqg6d4qefxls5"
+path="res://.godot/imported/CardPortraitFrame.png-50aa9d4fa2033ea3813b6bfd3e5e1841.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Resources/Textures/Enemies/demon.png"
-dest_files=["res://.godot/imported/demon.png-c67fa228ead1ce0d28cbed1a72f8b396.ctex"]
+source_file="res://Sprites/CardSprites/CardBoxComponent/CardFrameComponent/CardPortraitFrame.png"
+dest_files=["res://.godot/imported/CardPortraitFrame.png-50aa9d4fa2033ea3813b6bfd3e5e1841.ctex"]
 
 [params]
 
