@@ -48,10 +48,9 @@ public partial class CardManager
 	}
 	public void Discard(Card card) // Hand to Discard
 	{
-		DiscardPile.Insert(0, DrawPile[0]);
+		DiscardPile.Insert(0, HandPile[0]);
 		HandPile.Remove(card);
 		Renderer.GetInstance().UpdateHandDisplay();
-
 	}
 	public List<Card> GetHand() // Copies hand for external use, prevents direct manipulation of hand
 	{

@@ -1,7 +1,6 @@
 using Godot;
 using System;
 using System.Collections.Generic;
-
 public partial class Renderer
 {
     List<CardVisuals> HandList = new List<CardVisuals>();
@@ -23,25 +22,25 @@ public partial class Renderer
     }
     public void RemoveCard(Card card)
     {
-        if (!Visuals.ContainsKey(card))
+        if (Visuals.ContainsKey(card))
         {
             CardVisuals cardVisual = Visuals[card];
             Visuals.Remove(card);
             cardVisual.QueueFree();
         }
     }
-    public void UpdateHandDisplay()
+
+    public void UpdateHandDisplay() // Updates card display with list from CardManager
     {
-        int XOffSet = 250; // Adjust the spacing as needed
-        int YOffSet = 0;
         List<Card> hand = CardSystem.CardManager.GetHand();
 
-        foreach (CardVisuals cardVisual in HandList) // Compare hand, get old stuff out of hand
+        for (int i = HandList.Count - 1; i >= 0; i--) // backwards loop to avoid concurrent modification
         {
-            cardVisual.Position += new Vector2(0, 50); // Move card - RemoveCard
-            if (!hand.Contains(cardVisual.Card)) // If card is not in hand, remove it
+            CardVisuals card = HandList[i];
+            if (!hand.Contains(card.Card)) // If card is not in hand, remove it
             {
-                HandList.Remove(cardVisual);
+                HandList.Remove(Visuals[card.Card]);
+                RemoveCard(card.Card);
             }
         }
 
@@ -49,15 +48,28 @@ public partial class Renderer
         {
             AddCard(hand[i]); // Ensure the card visuals are created
             Card card = hand[i];
-            Visuals[card].Position = new Vector2(i * XOffSet, YOffSet); // Adjust the spacing as needed
+            PositionHandCard(card, i, hand.Count);
             if (!HandList.Contains(Visuals[card]))
             {
                 HandList.Add(Visuals[card]);
             }
         }
     }
-    
-    public void SpawnCard(Card card) // Spawn card in hand
+    public void PositionHandCard(Card card, int index, int HandCount) // Adjust the spacing as needed
+    {
+        int CardWidth = 240;
+        int Gap = 10;
+        int HandWidth = 1120;
+        HandWidth = Math.Min(HandWidth, (Gap + CardWidth) * HandCount);
+        int CardSpacing = HandWidth / HandCount;
+        Vector2 HandPosition = new Vector2(CardSpacing * index + CardSpacing / 2 - HandWidth / 2, 0);
+        
+        CardVisuals Visual = Visuals[card];
+        Visual.Position = HandPosition;
+    }
+
+
+    public void SpawnCard(Card card) // Spawn spawn card nodes trees
     {
         CardVisuals newCard = CardVisualsScene.Instantiate<CardVisuals>();
         newCard.CardData = card.CardData; // Set CardData so _Ready() goes before AddChild
@@ -65,9 +77,6 @@ public partial class Renderer
         CardSystem.AddChild(newCard); // Add scene tree
         Visuals[card] = newCard; // Add to dictionary
     }
-
-
-
 
     private static readonly Renderer Instance = new Renderer();
     public static Renderer GetInstance()

@@ -3,7 +3,7 @@ using System;
 
 public class Card
 {
-	public CardStatResource CardData;
+	public readonly CardStatResource CardData;
 	public Card(CardStatResource cardData)
 	{
 		CardData = cardData;

@@ -3,8 +3,9 @@
 [ext_resource type="Script" uid="uid://kgbbttrevbg7" path="res://Scripts/ResourceScripts/InventoryScriptResource.cs" id="1_c05pk"]
 [ext_resource type="Resource" uid="uid://62w8ro3emby6" path="res://Resources/CardStats/AttackCard.tres" id="1_v7j20"]
 [ext_resource type="Resource" uid="uid://cdooopetjei2r" path="res://Resources/CardStats/Defend.tres" id="2_3vwfp"]
+[ext_resource type="Resource" uid="uid://bawhq7yu2ajyl" path="res://Resources/CardStats/BigAttackCard.tres" id="3_3vwfp"]
 
 [resource]
 script = ExtResource("1_c05pk")
-Inventory = Array[Object]([ExtResource("1_v7j20"), ExtResource("2_3vwfp"), ExtResource("1_v7j20")])
+Inventory = Array[Object]([ExtResource("1_v7j20"), ExtResource("2_3vwfp"), ExtResource("1_v7j20"), ExtResource("3_3vwfp")])
 metadata/_custom_type_script = "uid://kgbbttrevbg7"
