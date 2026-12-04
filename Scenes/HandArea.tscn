@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://r522dptygu81"]
+
+[ext_resource type="Script" uid="uid://cwr1mubp24ng3" path="res://Scripts/HandArea.cs" id="1_w0uwb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6s31a"]
+
+[node name="HandArea" type="Area2D" unique_id=1647330075]
+collision_priority = 2.0
+script = ExtResource("1_w0uwb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1858807004]
+shape = SubResource("RectangleShape2D_6s31a")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

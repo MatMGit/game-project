@@ -3,23 +3,25 @@ using System;
 
 public partial class CardSystem : Node2D
 {
-	[Export] public InventoryScriptResource Inventory { get; set; }
+	[Export] public CardInventoryScriptResource CardInventory { get; set; }
 	[Export] private PackedScene CardVisualsScene { get; set; }
+    [Export] private HandArea HandArea { get; set; }
 	public CardManager CardManager;
+	public CombatSystem CombatSystem; // WIP Connect with Combat
 	public override void _Ready()
 	{
 		CardManager = new CardManager();
-		Renderer.GetInstance().init(CardVisualsScene, this);
+		CardRenderSystem.GetInstance().Init(CardVisualsScene, HandArea, this);
 		BeginGame();
 	}
 	public void BeginGame()
 	{
-		foreach (CardStatResource cardData in Inventory.Inventory)
+		foreach (CardStatResource cardData in CardInventory.CardInventory)
 		{
 			Card card = new Card(cardData);
 			CardManager.AddTopDeck(card);
 		}
 		CardManager.ShuffleDeck();
-		CardManager.Draw(2);
+		CardManager.Draw(8);
 	}
 }
