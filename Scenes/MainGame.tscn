@@ -1,7 +1,11 @@
 [gd_scene format=3 uid="uid://beruipa41ppg0"]
 
-[ext_resource type="PackedScene" uid="uid://duw707g27bdy5" path="res://Scenes/CardGameSystem.tscn" id="2_frf35"]
+[ext_resource type="Script" uid="uid://bcneirquci2p0" path="res://Scripts/Gameplay/Cards/CardSystem.cs" id="1_yprpe"]
+[ext_resource type="Resource" uid="uid://die5u8p82u5cx" path="res://Resources/Inventories/CardInventory.tres" id="2_ybmw1"]
 [ext_resource type="PackedScene" uid="uid://tp87khss7uts" path="res://Scenes/CardVisuals.tscn" id="2_yprpe"]
+[ext_resource type="PackedScene" uid="uid://r522dptygu81" path="res://Scenes/HandArea.tscn" id="4_d4f28"]
+[ext_resource type="Script" uid="uid://di8vy337sl341" path="res://Scripts/Gameplay/Entity/EntitySystem.cs" id="4_ybmw1"]
+[ext_resource type="Resource" uid="uid://rlml4mg63wfx" path="res://Resources/Inventories/EntitySpawns.tres" id="5_321ql"]
 
 [node name="MainGame" type="Node" unique_id=335424571]
 process_mode = 3
@@ -17,8 +21,19 @@ process_mode = 1
 
 [node name="System" type="Node" parent="." unique_id=1441702523]
 
-[node name="CardGameSystem" parent="System" unique_id=787825674 instance=ExtResource("2_frf35")]
+[node name="CardGame" type="Node2D" parent="System" unique_id=19467800]
+
+[node name="CardSystem" type="Node2D" parent="System/CardGame" unique_id=245636421 node_paths=PackedStringArray("HandArea")]
+script = ExtResource("1_yprpe")
+CardInventory = ExtResource("2_ybmw1")
 CardVisualsScene = ExtResource("2_yprpe")
+HandArea = NodePath("HandArea")
+
+[node name="HandArea" parent="System/CardGame/CardSystem" unique_id=1647330075 instance=ExtResource("4_d4f28")]
+
+[node name="EntitySystem" type="Node2D" parent="System/CardGame" unique_id=1612630643]
+script = ExtResource("4_ybmw1")
+EntitySpawn = ExtResource("5_321ql")
 
 [node name="UserInterface" type="Control" parent="." unique_id=1304862892]
 layout_mode = 3

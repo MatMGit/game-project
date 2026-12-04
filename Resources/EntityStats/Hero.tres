@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EntityStatResource" format=3 uid="uid://dbv8gbatt03m4"]
+
+[ext_resource type="Texture2D" uid="uid://dx3of8s1nwsad" path="res://Sprites/EnemySprites/hero.png" id="1_p13w7"]
+[ext_resource type="Script" uid="uid://bi7ns3yawbn4y" path="res://Scripts/ResourceScripts/EntityStatResource.cs" id="2_t13rs"]
+
+[resource]
+script = ExtResource("2_t13rs")
+EntityName = "Hero"
+Health = 100
+Scale = Vector2(0.1, 0.1)
+EntityImage = ExtResource("1_p13w7")
+EntityScriptResource = Array[Object]([])
+metadata/_custom_type_script = "uid://bi7ns3yawbn4y"

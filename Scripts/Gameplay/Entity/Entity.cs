@@ -4,17 +4,18 @@ using System.ComponentModel;
 
 [GlobalClass] public partial class Entity : Node2D
 {
-	private int Health;
-	public readonly EntityStatResource entityStatResource;
-	public Entity(EntityStatResource entityStatResource)
+	private int _health;
+	public readonly EntityStatResource EntityData;
+	public Entity(EntityStatResource entityStatResource) // Set initial stats
 	{
-		this.entityStatResource = entityStatResource;
-		Health = entityStatResource.Health;
+		this.EntityData = entityStatResource;
+		_health = entityStatResource.Health;
+        Scale = entityStatResource.Scale;
 	}
-	public void Hurt(int Damage)
+	public void Hurt(int damage)
 	{
-		Health -= Damage;
-		if (Health <= 0)
+		_health -= damage;
+		if (_health <= 0)
 		{
 			QueueFree();
 		}

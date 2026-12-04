@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EntitySpawnResource" format=3 uid="uid://rlml4mg63wfx"]
+
+[ext_resource type="Script" uid="uid://uht4v345s6d7" path="res://Scripts/ResourceScripts/EntitySpawnResource.cs" id="1_m71ed"]
+[ext_resource type="Resource" uid="uid://dbv8gbatt03m4" path="res://Resources/EntityStats/Hero.tres" id="1_pe3ip"]
+[ext_resource type="Resource" uid="uid://ckfdwm2g7v3k2" path="res://Resources/EntityStats/EnemyStats/Goblin.tres" id="2_todfj"]
+[ext_resource type="Resource" uid="uid://c3vjuouggcj44" path="res://Resources/EntityStats/EnemyStats/Demon.tres" id="3_xoqlf"]
+
+[resource]
+script = ExtResource("1_m71ed")
+EntitySpawn = Array[Object]([ExtResource("1_pe3ip"), ExtResource("2_todfj"), ExtResource("3_xoqlf"), ExtResource("2_todfj")])
+metadata/_custom_type_script = "uid://uht4v345s6d7"
