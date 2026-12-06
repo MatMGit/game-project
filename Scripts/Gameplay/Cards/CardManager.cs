@@ -4,7 +4,7 @@ using System.Collections.Generic;
 
 public class CardManager
 {
-	List<Card> _drawPile = new List<Card>();
+	List<Card> _drawPile = new List<Card>(); 
 	List<Card> _handPile = new List<Card>();
 	List<Card> _discardPile = new List<Card>();
 	public void AddTopDeck(Card card) // Add to top of deck

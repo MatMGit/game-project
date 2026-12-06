@@ -4,8 +4,10 @@
 [ext_resource type="Resource" uid="uid://62w8ro3emby6" path="res://Resources/CardStats/AttackCard.tres" id="1_v7j20"]
 [ext_resource type="Resource" uid="uid://cdooopetjei2r" path="res://Resources/CardStats/Defend.tres" id="2_3vwfp"]
 [ext_resource type="Resource" uid="uid://bawhq7yu2ajyl" path="res://Resources/CardStats/BigAttackCard.tres" id="3_3vwfp"]
+[ext_resource type="Resource" uid="uid://beab4nt0d71vn" path="res://Resources/CardStats/Heal.tres" id="4_gr4n0"]
+[ext_resource type="Resource" uid="uid://d2j3h6g4wcu47" path="res://Resources/CardStats/Parry.tres" id="5_lc4ho"]
 
 [resource]
 script = ExtResource("1_qud5f")
-CardInventory = Array[Object]([ExtResource("1_v7j20"), ExtResource("3_3vwfp"), ExtResource("1_v7j20"), ExtResource("2_3vwfp"), ExtResource("2_3vwfp"), ExtResource("1_v7j20"), ExtResource("1_v7j20"), ExtResource("1_v7j20")])
+CardInventory = Array[Object]([ExtResource("1_v7j20"), ExtResource("2_3vwfp"), ExtResource("3_3vwfp"), ExtResource("4_gr4n0"), ExtResource("5_lc4ho")])
 metadata/_custom_type_script = "uid://bg3m4vtve06fl"

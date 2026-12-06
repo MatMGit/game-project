@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://s73unps37ljy"
-path="res://.godot/imported/CardPortrait-Attack.png-5e86b99cca6dbebfaf2a511e58bd7e92.ctex"
+path="res://.godot/imported/CardPortraitAttack.png-f8579159309d19857b7695ee7726b8b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/CardSprites/CardPortraitComponent/CardPortrait-Attack.png"
-dest_files=["res://.godot/imported/CardPortrait-Attack.png-5e86b99cca6dbebfaf2a511e58bd7e92.ctex"]
+source_file="res://Sprites/CardSprites/CardPortraitComponent/CardPortraitAttack.png"
+dest_files=["res://.godot/imported/CardPortraitAttack.png-f8579159309d19857b7695ee7726b8b7.ctex"]
 
 [params]
 

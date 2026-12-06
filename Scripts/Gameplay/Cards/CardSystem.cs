@@ -16,12 +16,12 @@ public partial class CardSystem : Node2D
 	}
 	public void BeginGame()
 	{
-		foreach (CardStatResource cardData in CardInventory.CardInventory)
+		foreach (CardStatResource cardData in CardInventory.CardInventory) 
 		{
 			Card card = new Card(cardData);
 			CardManager.AddTopDeck(card);
 		}
 		CardManager.ShuffleDeck();
-		CardManager.Draw(8);
+		CardManager.Draw(4);
 	}
 }
