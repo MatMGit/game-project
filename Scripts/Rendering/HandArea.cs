@@ -12,7 +12,6 @@ public partial class HandArea : Area2D
 
         if (@event is InputEventMouseButton mouseEvent && mouseEvent.Pressed && mouseEvent.ButtonIndex == MouseButton.Left) // Left Click
         {
-            GD.Print(handCards.Count + " cards in hand");
             foreach (Card card in handCards)
             {
                 CardVisuals cardVisual = CardRenderSystem.GetInstance().GetCardVisual(card); // Card position
@@ -21,7 +20,7 @@ public partial class HandArea : Area2D
 
                 Vector2 worldPos = GetCanvasTransform().AffineInverse() * mouseEvent.Position; // Convert mouse position to world coordinates
 
-                if (worldPos.X >= cardX && worldPos.X <= cardX + cardWidth && worldPos.Y >= cardY && worldPos.Y <= cardY + cardHeight) // Check if mouse inside card bounds
+                if (worldPos.X >= cardX && worldPos.X <= cardX + cardWidth && worldPos.Y >= cardY && worldPos.Y <= cardY + cardHeight) // Check if mouse on a card
                 {
                     cardSystem.CardManager.Play(card, cardSystem);
                     break; // Exit the loop after playing the card

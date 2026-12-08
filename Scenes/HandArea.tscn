@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://r522dptygu81"]
 
-[ext_resource type="Script" uid="uid://cwr1mubp24ng3" path="res://Scripts/HandArea.cs" id="1_w0uwb"]
+[ext_resource type="Script" uid="uid://cwr1mubp24ng3" path="res://Scripts/Rendering/HandArea.cs" id="1_w0uwb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6s31a"]
 
