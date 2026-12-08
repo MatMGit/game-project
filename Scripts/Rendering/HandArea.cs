@@ -4,12 +4,12 @@ using System.Collections.Generic;
 
 public partial class HandArea : Area2D
 {
-    public void _on_input_event(Node viewport, InputEvent @event, int shape_idx)
+    public void _on_input_event(Node viewport, InputEvent @event, int shape_idx) // Check Left Click
     {
-        if (@event is InputEventMouseButton mouseEvent && mouseEvent.Pressed && mouseEvent.ButtonIndex == MouseButton.Left) // Left Click
+        Card card = CheckCardHovered();
+        if (@event is InputEventMouseButton mouseEvent && mouseEvent.Pressed && mouseEvent.ButtonIndex == MouseButton.Left && card != null)
         {
             CardSystem cardSystem = GetParent<CardSystem>();
-            Card card = CheckCardHovered();
             cardSystem.CardManager.Play(card, cardSystem);
         }
     }
@@ -38,6 +38,22 @@ public partial class HandArea : Area2D
     }
     public override void _Process(double delta)
     {
-        GD.Print(CheckCardHovered() ?? (object)"No card hovered");
+        Card hoveredCard = CheckCardHovered();
+        CardSystem cardSystem = GetParent<CardSystem>();
+        List<Card> handCards = cardSystem.CardManager.GetHand();
+        foreach (Card card in handCards)
+        {
+            CardVisuals cardVisual = CardRenderSystem.GetInstance().GetCardVisual(card);
+            if (cardVisual == null) continue; // Skip if cardVisual is null
+
+            if (card == hoveredCard)
+            {
+                cardVisual.Highlight();
+            }
+            else 
+            {
+                cardVisual.UnHighlight();
+            }
+        }
     }
 }

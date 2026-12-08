@@ -9,5 +9,5 @@
 
 [resource]
 script = ExtResource("1_qud5f")
-CardInventory = Array[Object]([ExtResource("1_v7j20"), ExtResource("2_3vwfp"), ExtResource("3_3vwfp"), ExtResource("4_gr4n0"), ExtResource("5_lc4ho")])
+CardInventory = Array[Object]([ExtResource("1_v7j20"), ExtResource("2_3vwfp"), ExtResource("3_3vwfp"), ExtResource("4_gr4n0"), ExtResource("5_lc4ho"), ExtResource("1_v7j20"), ExtResource("3_3vwfp")])
 metadata/_custom_type_script = "uid://bg3m4vtve06fl"
