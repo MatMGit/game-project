@@ -27,4 +27,12 @@ public partial class CardVisuals : Node2D
 		GetNode<Sprite2D>("CardType/BaseCard/BaseCardComponent").Texture = CardData.TypeBaseTexture(); //reference card type
 		GetNode<Sprite2D>("CardPortrait/CardPortraitComponent").Texture = CardData.CardPortrait;
 	}
+    public void Highlight()
+    {
+		GetNode<Sprite2D>("CardFrame/CardFrameComponent").Modulate = new Color(1, 1, 0); // Yellow highlight
+	}
+    public void UnHighlight()
+    {
+		GetNode<Sprite2D>("CardFrame/CardFrameComponent").Modulate = new Color(1, 1, 1); // 
+	}
 }

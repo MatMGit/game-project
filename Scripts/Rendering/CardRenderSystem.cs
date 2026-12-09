@@ -104,6 +104,6 @@ public class CardRenderSystem
     }
     private CardRenderSystem()
     {
-
+        
     }
 }

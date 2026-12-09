@@ -22,6 +22,6 @@ public partial class CardSystem : Node2D
 			CardManager.AddTopDeck(card);
 		}
 		CardManager.ShuffleDeck();
-		CardManager.Draw(4);
+		CardManager.Draw(8);
 	}
 }
