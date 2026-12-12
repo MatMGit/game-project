@@ -13,16 +13,28 @@ public class EntityRenderSystem
     public void Init(EntitySystem entitySystem)
     {
         _entitySystem = entitySystem;
-        _teams[Team.Hero] = _heroList;
-        _teams[Team.Enemy] = _enemyList;
     }
     public void SpawnEntity(Entity entity)
     {
         _entitySystem.AddChild(entity); // create child node
-        Sprite2D newEntity = new Sprite2D(); // create sprite node
+        Sprite2D newEntity = new(); // create sprite node
         newEntity.Texture = entity.EntityData.EntityImage; // Set image
         newEntity.Scale = entity.EntityData.Scale; // Set scale
         entity.AddChild(newEntity); // Add sprite to entity node
+        
+        ProgressBar healthBar = new(); // add health bar
+        healthBar.MaxValue = entity.EntityData.Health;
+        healthBar.Value = healthBar.MaxValue;
+        healthBar.Position = new Vector2(entity.Position.X - 150, 120/entity.EntityData.Scale.Y); // change so it works with scaling later
+        healthBar.Scale = new Vector2(1/entity.EntityData.Scale.X, 1/entity.EntityData.Scale.Y); // normalize
+        healthBar.Size += new Vector2(150, 15); // double x position to offset
+        StyleBoxFlat healthBarBox = new();
+        healthBarBox.SetBorderWidthAll(3);
+        healthBarBox.BorderColor = new Color(0f, 0f, 0f);
+        healthBarBox.BgColor = new Color(0.85f, 0.1f, 0.1f);
+        healthBar.AddThemeStyleboxOverride("fill", healthBarBox);
+        
+        entity.AddChild(healthBar);
     }
     public void SetTeamSides(Entity entity) // only runs once at beginning combat
     {
@@ -50,9 +62,7 @@ public class EntityRenderSystem
                 {
                     _heroList.Add(entity);
                 };
-
             }
-
 
             {
                 return;
