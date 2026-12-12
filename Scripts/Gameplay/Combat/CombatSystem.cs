@@ -7,4 +7,5 @@ public partial class CombatSystem
 	{
 		Target.Hurt(Damage);
 	}
+	
 }

@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 public class CardRenderSystem
 {
-    List<CardVisuals> _handList = new List<CardVisuals>();
+    private List<CardVisuals> _handList = new();
     private Dictionary<Card, CardVisuals> _visuals = new();
     private PackedScene _cardVisualsScene;
     private CardSystem _cardSystem;
@@ -66,7 +66,7 @@ public class CardRenderSystem
             }
         }
 
-        for (int i = 0; i < hand.Count; i++) // Adds to hand // WIP positioning
+        for (int i = 0; i < hand.Count; i++) // Adds to hand
         {
             AddCard(hand[i]); // Ensure the card visuals are created
             Card card = hand[i];
@@ -83,7 +83,7 @@ public class CardRenderSystem
         HandWidth = Math.Min(HandWidth, (gap + CardWidth) * handCount);
         int cardSpacing = HandWidth / handCount;
         Vector2 handPosition = new Vector2(cardSpacing * index + cardSpacing / 2f - HandWidth / 2f, _handY);
-            
+
         CardVisuals visual = _visuals[card];
         visual.Position = handPosition;
     }

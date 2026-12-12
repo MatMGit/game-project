@@ -21,7 +21,7 @@ public partial class EntitySystem : Node2D
 			Entity entity = new Entity(entityData);
             
 			EntityRenderSystem.GetInstance().SpawnEntity(entity);
+            EntityRenderSystem.GetInstance().SetTeamSides(entity);
 		}
-        
 	}
 }

@@ -7,7 +7,8 @@
 script = ExtResource("1_m1hfm")
 EntityName = "Goblin"
 Health = 10
-Scale = Vector2(0.1, 0.1)
+Scale = Vector2(0.4, 0.4)
 EntityImage = ExtResource("1_hto0s")
+Team = 2
 EntityScriptResource = Array[Object]([])
 metadata/_custom_type_script = "uid://bi7ns3yawbn4y"
