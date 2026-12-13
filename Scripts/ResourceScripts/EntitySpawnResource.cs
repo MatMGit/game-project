@@ -3,5 +3,5 @@ using System;
 
 [GlobalClass] public partial class EntitySpawnResource : Resource
 {
-    [Export] public EntityStatResource[] EntitySpawn { get; set; } = null;
+	[Export] public EntityStatResource[] EntitySpawn { get; set; } = null;
 }

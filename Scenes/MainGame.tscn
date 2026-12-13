@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://beruipa41ppg0"]
 
-[ext_resource type="Script" uid="uid://bcneirquci2p0" path="res://Scripts/Gameplay/Cards/CardSystem.cs" id="1_yprpe"]
+[ext_resource type="Texture2D" uid="uid://bui4orh21ysb8" path="res://Torchlit Pixel Dungeon Corridor.png" id="1_fpdtd"]
+[ext_resource type="Script" uid="uid://bcneirquci2p0" path="res://scripts/Gameplay/Cards/CardSystem.cs" id="1_yprpe"]
 [ext_resource type="Resource" uid="uid://die5u8p82u5cx" path="res://Resources/Inventories/CardInventory.tres" id="2_ybmw1"]
-[ext_resource type="PackedScene" uid="uid://tp87khss7uts" path="res://Scenes/CardVisuals.tscn" id="2_yprpe"]
-[ext_resource type="PackedScene" uid="uid://r522dptygu81" path="res://Scenes/HandArea.tscn" id="4_d4f28"]
-[ext_resource type="Script" uid="uid://di8vy337sl341" path="res://Scripts/Gameplay/Entity/EntitySystem.cs" id="4_ybmw1"]
+[ext_resource type="PackedScene" uid="uid://tp87khss7uts" path="res://scenes/CardVisuals.tscn" id="2_yprpe"]
+[ext_resource type="PackedScene" uid="uid://r522dptygu81" path="res://scenes/HandArea.tscn" id="4_d4f28"]
+[ext_resource type="Script" uid="uid://di8vy337sl341" path="res://scripts/Gameplay/Entity/EntitySystem.cs" id="4_ybmw1"]
 [ext_resource type="Resource" uid="uid://rlml4mg63wfx" path="res://Resources/Inventories/EntitySpawns.tres" id="5_321ql"]
 
 [node name="MainGame" type="Node" unique_id=335424571]
@@ -18,6 +19,11 @@ process_mode = 1
 [node name="Entities" type="Node2D" parent="World" unique_id=982027931]
 
 [node name="Camera2D" type="Camera2D" parent="World" unique_id=1353440575]
+
+[node name="Background" type="Sprite2D" parent="World" unique_id=1063144485]
+position = Vector2(28, -80)
+scale = Vector2(0.8791866, 0.803932)
+texture = ExtResource("1_fpdtd")
 
 [node name="System" type="Node" parent="." unique_id=1441702523]
 

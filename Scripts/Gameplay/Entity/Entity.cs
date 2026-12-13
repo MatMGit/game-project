@@ -14,20 +14,20 @@ using gameproject.Scripts.Rendering;
 	{
 		this.EntityData = entityStatResource;
 		_health = entityStatResource.Health;
-        _team = entityStatResource.Team;
-        Scale = entityStatResource.Scale;
-        TurnEntityCounter = new OneInN(2);
+		_team = entityStatResource.Team;
+		Scale = entityStatResource.Scale;
+		TurnEntityCounter = new OneInN(2);
 	}
-    public int GetHealth()
-    {
-	    return _health;
-    }
+	public int GetHealth()
+	{
+		return _health;
+	}
 	public void Hurt(int damage)
 	{
-        
+		
 		_health -= damage;
 		EntityRenderSystem.GetInstance().UpdateHealth(this);
-        GD.Print(_health + "/" + EntityData.Health); 
+		GD.Print(_health + "/" + EntityData.Health); 
 		if (_health <= 0)
 		{
 			Kill();
@@ -36,11 +36,11 @@ using gameproject.Scripts.Rendering;
 
 	public void Kill()
 	{
-        QueueFree();
-        CardSystem.EntitySystem.RemoveFromGame(this, CardSystem);
+		QueueFree();
+		CardSystem.EntitySystem.RemoveFromGame(this, CardSystem);
 	}
-    public void SetCardSystem(CardSystem cardSystem)
-    {
-	    this.CardSystem = cardSystem;
-    }
+	public void SetCardSystem(CardSystem cardSystem)
+	{
+		this.CardSystem = cardSystem;
+	}
 }
