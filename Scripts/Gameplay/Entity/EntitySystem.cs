@@ -1,12 +1,14 @@
 using Godot;
 using System;
+using System.Collections.Generic;
+using gameproject.Scripts.Rendering;
 
 public partial class EntitySystem : Node2D
 {
 	[Export] public EntitySpawnResource EntitySpawn { get; set; }
+    [Export] public CardSystem cardSystem { get; set; }
+    private List<Entity> Entities = new();
 	public CombatSystem CombatSystem;
-    private Entity _entity;
-    
 	public override void _Ready()
 	{
         EntityRenderSystem.GetInstance().Init(this);
@@ -19,11 +21,24 @@ public partial class EntitySystem : Node2D
 			Entity entity = new Entity(entityData);
             
 			EntityRenderSystem.GetInstance().SpawnEntity(entity);
-            EntityRenderSystem.GetInstance().SetTeamSides(entity);
+			AddToGame(entity, cardSystem);
+            EntityRenderSystem.GetInstance().SetTeamSides(entity); // fix this later
 		}
+	}
 
-		CombatSystem = new();
-		int turnTime = CombatSystem.TurnTime;
-		GD.Print("Turn: " + turnTime);
+	public void AddToGame(Entity entity, CardSystem cardSystem)
+	{
+        Entities.Add(entity);
+		entity.SetCardSystem(cardSystem);
+	}
+    	public void RemoveFromGame(Entity entity, CardSystem cardSystem)
+	{
+        Entities.Remove(entity);
+        entity.SetCardSystem(null);
+	}
+    
+	public List<Entity> GetEntities()
+	{
+		return new(Entities);
 	}
 }

@@ -3,5 +3,5 @@ using System;
 
 [GlobalClass] public abstract partial class EntityScriptResource : Resource
 {
-    public abstract void Action(Entity entity, CombatSystem combatSystem);
+    public abstract void Action(Entity entity, CardSystem cardSystem);
 }

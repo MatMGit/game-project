@@ -10,7 +10,7 @@ using System.Runtime.ExceptionServices;
     public override void Action(Card card, CardSystem cardSystem)
     {
         Entity target = null;
-        foreach (Node child in cardSystem.EntitySystem.GetChildren()) // first enemy in entity
+        foreach (Node child in cardSystem.EntitySystem.GetChildren()) // first enemy in entity delete later
         {
             if (child is Entity entity && entity.EntityData.Team == Team.Enemy)
             {

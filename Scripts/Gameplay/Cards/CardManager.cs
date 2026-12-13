@@ -42,7 +42,7 @@ public class CardManager
 		foreach (var script in card.CardData.CardScriptResource) // Scripts of card
 		{
 			script.Action(card, cardSystem);
-		}
+		}    
 		Discard(card);
 	}
 	public void Discard(Card card) // Hand to Discard

@@ -1,6 +1,7 @@
-using Godot;
+namespace gameproject.Scripts.Rendering;
 using System;
 using System.Collections.Generic;
+using Godot;
 
 public class EntityRenderSystem
 {
@@ -56,22 +57,22 @@ public class EntityRenderSystem
     {
 
         /*
-        for (int i = 1; i < _teamCount; i++) // Check how many teams exists later
+    for (int i = 1; i < _teamCount; i++) // Check how many teams exists later
+    {
+        // check EntitySpawn list from EntitySystem.cs if Team enum match i, add to _teams dictionary
+        foreach (EntityStatResource entityData in _entitySystem.EntitySpawn.EntitySpawn)
         {
-            // check EntitySpawn list from EntitySystem.cs if Team enum match i, add to _teams dictionary
-            foreach (EntityStatResource entityData in _entitySystem.EntitySpawn.EntitySpawn)
+            if ((int)entity.EntityData.Team == _teamCount)
             {
-                if ((int)entity.EntityData.Team == _teamCount)
-                {
-                    _heroList.Add(entity);
-                };
-            }
-
-            {
-                return;
-            }
+                _heroList.Add(entity);
+            };
         }
-        */
+
+        {
+            return;
+        }
+    }
+    */
         entity.Position = entityPosition;
     }
    

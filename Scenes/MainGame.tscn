@@ -32,9 +32,10 @@ EntitySystem = NodePath("../EntitySystem")
 
 [node name="HandArea" parent="System/CardGame/CardSystem" unique_id=1647330075 instance=ExtResource("4_d4f28")]
 
-[node name="EntitySystem" type="Node2D" parent="System/CardGame" unique_id=1612630643]
+[node name="EntitySystem" type="Node2D" parent="System/CardGame" unique_id=1612630643 node_paths=PackedStringArray("cardSystem")]
 script = ExtResource("4_ybmw1")
 EntitySpawn = ExtResource("5_321ql")
+cardSystem = NodePath("../CardSystem")
 
 [node name="UserInterface" type="Control" parent="." unique_id=1304862892]
 layout_mode = 3

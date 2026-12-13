@@ -2,6 +2,12 @@
 
 [ext_resource type="Texture2D" uid="uid://sqoo74h8qg3v" path="res://Sprites/EnemySprites/abuse_goblin_60sec.png" id="1_hto0s"]
 [ext_resource type="Script" uid="uid://bi7ns3yawbn4y" path="res://Scripts/ResourceScripts/EntityStatResource.cs" id="1_m1hfm"]
+[ext_resource type="Script" uid="uid://y5reblwiyroo" path="res://Scripts/ResourceScripts/EntityScripts/Attack.cs" id="2_u7xvm"]
+
+[sub_resource type="Resource" id="Resource_2jylc"]
+script = ExtResource("2_u7xvm")
+Damage = 5
+metadata/_custom_type_script = "uid://y5reblwiyroo"
 
 [resource]
 script = ExtResource("1_m1hfm")
@@ -10,5 +16,5 @@ Health = 10
 Scale = Vector2(0.4, 0.4)
 EntityImage = ExtResource("1_hto0s")
 Team = 2
-EntityScriptResource = Array[Object]([])
+EntityScriptResource = Array[Object]([SubResource("Resource_2jylc")])
 metadata/_custom_type_script = "uid://bi7ns3yawbn4y"

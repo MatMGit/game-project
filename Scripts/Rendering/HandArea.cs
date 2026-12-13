@@ -11,7 +11,7 @@ public partial class HandArea : Area2D
         if (@event is InputEventMouseButton mouseEvent && mouseEvent.Pressed && mouseEvent.ButtonIndex == MouseButton.Left && card != null)
         {
             CardSystem cardSystem = GetParent<CardSystem>();
-            cardSystem.CardManager.Play(card, cardSystem);
+            cardSystem.CombatSystem.Move(cardSystem, card);
         }
     }
 
