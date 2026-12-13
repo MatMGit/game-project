@@ -11,7 +11,7 @@ public partial class HandArea : Area2D
         if (@event is InputEventMouseButton mouseEvent && mouseEvent.Pressed && mouseEvent.ButtonIndex == MouseButton.Left && card != null)
         {
             CardSystem cardSystem = GetParent<CardSystem>();
-            cardSystem.CardManager.Play(card, cardSystem);
+            cardSystem.CombatSystem.Move(cardSystem, card);
         }
     }
 
@@ -62,7 +62,7 @@ public partial class HandArea : Area2D
                 cardVisual.ZIndex = 0; // Reset zIndex if no card is hovered
             }
             else // if (hoveredCard != null)
-            {
+            { // Add this to default updatehandrender later
                 int zIndex = -Math.Abs(i - handCards.IndexOf(hoveredCard)); // Calculate zIndex based on distance from hovered card
                 cardVisual.ZIndex = zIndex; // Set zIndex to negative value for proper layering
             } 

@@ -7,10 +7,12 @@ public partial class CardSystem : Node2D
 	[Export] private PackedScene CardVisualsScene { get; set; }
     [Export] private HandArea HandArea { get; set; }
 	public CardManager CardManager;
+    [Export] public EntitySystem EntitySystem { get; set; }
 	public CombatSystem CombatSystem; // WIP Connect with Combat
 	public override void _Ready()
 	{
-		CardManager = new CardManager();
+		CardManager = new();
+        CombatSystem = new();
 		CardRenderSystem.GetInstance().Init(CardVisualsScene, HandArea, this);
 		BeginGame();
 	}
