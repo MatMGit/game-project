@@ -1,8 +1,8 @@
 [gd_resource type="Resource" script_class="EntityStatResource" format=3 uid="uid://ckfdwm2g7v3k2"]
 
 [ext_resource type="Texture2D" uid="uid://sqoo74h8qg3v" path="res://Sprites/EnemySprites/abuse_goblin_60sec.png" id="1_hto0s"]
-[ext_resource type="Script" uid="uid://bi7ns3yawbn4y" path="res://scripts/ResourceScripts/EntityStatResource.cs" id="1_m1hfm"]
-[ext_resource type="Script" uid="uid://y5reblwiyroo" path="res://scripts/ResourceScripts/EntityScripts/Attack.cs" id="2_u7xvm"]
+[ext_resource type="Script" uid="uid://bi7ns3yawbn4y" path="res://Scripts/ResourceScripts/EntityStatResource.cs" id="1_m1hfm"]
+[ext_resource type="Script" uid="uid://y5reblwiyroo" path="res://Scripts/ResourceScripts/EntityScripts/Attack.cs" id="2_u7xvm"]
 
 [sub_resource type="Resource" id="Resource_2jylc"]
 script = ExtResource("2_u7xvm")
