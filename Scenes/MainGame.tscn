@@ -23,11 +23,12 @@ process_mode = 1
 
 [node name="CardGame" type="Node2D" parent="System" unique_id=19467800]
 
-[node name="CardSystem" type="Node2D" parent="System/CardGame" unique_id=245636421 node_paths=PackedStringArray("HandArea")]
+[node name="CardSystem" type="Node2D" parent="System/CardGame" unique_id=245636421 node_paths=PackedStringArray("HandArea", "EntitySystem")]
 script = ExtResource("1_yprpe")
 CardInventory = ExtResource("2_ybmw1")
 CardVisualsScene = ExtResource("2_yprpe")
 HandArea = NodePath("HandArea")
+EntitySystem = NodePath("../EntitySystem")
 
 [node name="HandArea" parent="System/CardGame/CardSystem" unique_id=1647330075 instance=ExtResource("4_d4f28")]
 

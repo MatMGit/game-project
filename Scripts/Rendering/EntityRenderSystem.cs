@@ -6,9 +6,7 @@ public class EntityRenderSystem
 {
     private EntitySystem _entitySystem;
     private Dictionary<Team, List<Entity>> _teams = new();
-    private List<Entity> _heroList;
-    private List<Entity> _enemyList;
-
+    private Dictionary<Entity, ProgressBar> _healthbar = new();
     private int _teamCount = 2; // for now only 2 teams hero and enemy // private Dictionary<Team, List<Entity>> _teams = new();
     public void Init(EntitySystem entitySystem)
     {
@@ -33,7 +31,7 @@ public class EntityRenderSystem
         healthBarBox.BorderColor = new Color(0f, 0f, 0f);
         healthBarBox.BgColor = new Color(0.85f, 0.1f, 0.1f);
         healthBar.AddThemeStyleboxOverride("fill", healthBarBox);
-        
+        _healthbar[entity] = healthBar;
         entity.AddChild(healthBar);
     }
     public void SetTeamSides(Entity entity) // only runs once at beginning combat
@@ -49,6 +47,11 @@ public class EntityRenderSystem
         SetEntityPosition(entity, entityPosition);
     }
 
+    public void UpdateHealth(Entity entity)
+    {
+        ProgressBar healthBar = _healthbar[entity];
+        healthBar.Value = entity.GetHealth();
+    }
     public void SetEntityPosition(Entity entity, Vector2 entityPosition) // to do later
     {
 

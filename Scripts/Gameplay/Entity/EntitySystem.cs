@@ -4,13 +4,11 @@ using System;
 public partial class EntitySystem : Node2D
 {
 	[Export] public EntitySpawnResource EntitySpawn { get; set; }
-    
-	private Entity _entity;
-    public EntityManager EntityManager;
+	public CombatSystem CombatSystem;
+    private Entity _entity;
     
 	public override void _Ready()
 	{
-        EntityManager = new EntityManager();
         EntityRenderSystem.GetInstance().Init(this);
         BeginGame();
 	}
@@ -23,5 +21,9 @@ public partial class EntitySystem : Node2D
 			EntityRenderSystem.GetInstance().SpawnEntity(entity);
             EntityRenderSystem.GetInstance().SetTeamSides(entity);
 		}
+
+		CombatSystem = new();
+		int turnTime = CombatSystem.TurnTime;
+		GD.Print("Turn: " + turnTime);
 	}
 }
